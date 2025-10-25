@@ -2,7 +2,7 @@ package domain;
 
 /**
  *
- * @author Victor Cardoso
+ * @author Bruno Costa
  */
 public class Luz {
     public void ligar() {

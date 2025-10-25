@@ -4,7 +4,7 @@ import interfaces.Command;
 
 /**
  *
- * @author Victor Cardoso
+ * @author Bruno Costa
  */
 public class ControleRemoto {
     private Command command;

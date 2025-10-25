@@ -5,7 +5,7 @@ import interfaces.Command;
 
 /**
  *
- * @author Victor Cardoso
+ * @author Bruno costa
  */
 public class DesligarLuzCommand implements Command {
     private Luz luz;

@@ -8,7 +8,7 @@ import interfaces.Command;
 
 /**
  *
- * @author Victor Cardoso
+ * @author Bruno Costa
  */
 public class CommandExample {
     public static void main(String[] args) {

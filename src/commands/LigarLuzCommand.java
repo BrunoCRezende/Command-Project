@@ -5,7 +5,7 @@ import interfaces.Command;
 
 /**
  *
- * @author Victor Cardoso
+ * @author bruno costa
  */
 public class LigarLuzCommand implements Command {
     private Luz luz;

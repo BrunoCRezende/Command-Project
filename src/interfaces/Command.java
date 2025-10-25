@@ -2,7 +2,7 @@ package interfaces;
 
 /**
  *
- * @author Victor Cardoso
+ * @author Bruno Costa
  */
 public interface Command {
     public void execute();
